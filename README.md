@@ -2,7 +2,7 @@
 
 Senior Systems, Backend & Mobile Engineer building high-throughput Java/Spring architectures, zero-knowledge end-to-end encrypted (E2EE) real-time communication, custom C++/Android NDK hardware integrations, and self-hosted cloud infrastructure.
 
-- 🌐 **Portfolio & Architecture Brief:** [sufian-bn.github.io/hello](https://sufian-bn.github.io/hello/) *(or update if your GitHub Pages URL changed)*
+- 🌐 **Portfolio & Architecture Brief:** [sufian-bn.github.io/hello](https://sufian-bn.github.io/hello/) 
 - 💼 **Focus:** Remote Senior Engineering Roles, Distributed Systems, E2EE/WebRTC, Android & Embedded/NDK, Bare-Metal & Cloud DevOps
 - 🌍 **Collaboration:** Experienced working remotely with teams across the USA, Austria, Canada, Romania, and India
 
